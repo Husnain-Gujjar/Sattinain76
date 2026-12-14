@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10051d">
+  <meta name="description" content="A little universe, made just for you.">
+  <title>The Unlocked Heart — A Gift for You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Great+Vibes&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <script type="module" src="rose3d.js"></script>
+</head>
+<body>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <main class="experience" id="experience">
+    <section class="scene active" id="lockScreen" aria-label="Welcome and password">
+      <div class="top-note"><span class="tiny-heart">♡</span> FOR MY BELOVED <span class="tiny-heart">♡</span></div>
+      <div class="hero-heading">
+        <div class="crown-heart" aria-hidden="true"><span>♕</span><b>♡</b></div>
+        <p class="eyebrow">A little universe, made just for you</p>
+        <h1>The Unlocked Heart</h1>
+        <p class="subtitle">A Special Gift <i>…</i> Just for You <span>♥</span></p>
+      </div>
+
+      <div class="gift-stage" aria-hidden="true">
+        <div class="moon"></div>
+        <div class="distant-castle"><i></i><i></i><i></i></div>
+        <div class="lantern"><span></span></div>
+        <div class="butterfly butterfly-left">ღ</div>
+        <div class="butterfly butterfly-right">ღ</div>
+        <div class="gift-glow"></div>
+        <div class="gift-box">
+          <div class="gift-lid"><span class="bow bow-left"></span><span class="bow bow-right"></span><span class="bow-knot"></span></div>
+          <div class="gift-body"><div class="ribbon"></div><div class="gift-heart">♡<small>⌑</small></div></div>
+        </div>
+        <div class="rose rose-left">✿</div><div class="rose rose-right">✿</div>
+        <div class="floor-glow"></div>
+      </div>
+
+      <div class="welcome-copy">
+        <p>Some gifts are not wrapped in paper,</p>
+        <p>but in emotions, memories and love…</p>
+        <p>Let’s unlock this journey <em>together</em> <span>♥</span></p>
+      </div>
+
+      <form class="unlock-form" id="unlockForm">
+        <label class="sr-only" for="passwordInput">Enter your secret code</label>
+        <div class="input-wrap">
+          <span class="input-lock" aria-hidden="true">♙</span>
+          <input id="passwordInput" type="password" placeholder="Enter Your Secret Code…" autocomplete="off" required>
+          <button class="eye-button" id="togglePassword" type="button" aria-label="Show password">◉</button>
+        </div>
+        <p class="feedback" id="feedback" aria-live="polite"></p>
+        <button class="primary-button" type="submit"><span>♥</span> Unlock My Heart</button>
+      </form>
+      <footer class="closing-line"><span></span><b>♡</b><span></span><p>Because You Make My World Brighter <i>♥</i></p></footer>
+    </section>
+
+    <section class="scene story-scene" id="portalSceneScreen" hidden>
+      <p class="eyebrow">THE MAGIC BEGINS</p>
+      <div class="scene-emblem">✧</div>
+      <h2>A world of little wonders</h2>
+      <p class="scene-copy">Beyond this moment is a collection of words, memories and feelings, gathered with you in mind.</p>
+      <button class="primary-button next-button" id="continueButton">Step into our little world <span>→</span></button>
+    </section>
+
+    <section class="scene story-scene" id="mehruScreen" hidden>
+      <p class="eyebrow">A NOTE FROM THE HEART</p>
+      <div class="scene-emblem">♡</div>
+      <h2>There is something about you…</h2>
+      <p class="scene-copy">…that makes ordinary moments feel special. This little space is my way of celebrating the happiness you bring into my world.</p>
+      <button class="primary-button next-button" id="mehruContinueButton">Continue our journey <span>→</span></button>
+    </section>
+
+    <section class="scene story-scene" id="hiddenScreen" hidden>
+      <p class="eyebrow">A LITTLE PAUSE</p>
+      <div class="scene-emblem">✦</div>
+      <h2>Some feelings need no occasion</h2>
+      <p class="scene-copy">Just a quiet moment, a thoughtful surprise, and a reminder that you are deeply appreciated.</p>
+      <button class="primary-button next-button" id="hiddenContinueButton">One last thing… <span>→</span></button>
+    </section>
+
+    <section class="scene final-scene" id="finalScreen" hidden>
+      <div class="final-crown" aria-hidden="true">♕</div>
+      <p class="eyebrow final-eyebrow">A PROMISE WRITTEN IN THE STARS</p>
+      <h2 class="final-title">To My <em>Future Wifey</em></h2>
+      <p class="final-subtitle">A rare beauty, wrapped in a little mystery.</p>
+      <div class="rose-art-wrap" role="img" aria-label="A fully three-dimensional black rose with layered curved petals, a stem and silver thorn wire spiraling around it">
+        <canvas id="rose3dCanvas" aria-hidden="true"></canvas>
+        <span class="rose-orbit orbit-one" aria-hidden="true"></span>
+        <span class="rose-orbit orbit-two" aria-hidden="true"></span>
+        <span class="rose-spark spark-one" aria-hidden="true">✦</span>
+        <span class="rose-spark spark-two" aria-hidden="true">✧</span>
+        <span class="rose-spark spark-three" aria-hidden="true">✦</span>
+      </div>
+      <p class="final-caption">For the one I hope to call my forever.</p>
+      <button class="text-button" id="restartButton">↶ Begin again</button>
+    </section>
+  </main>
+</body>
+</html>
